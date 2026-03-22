@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Landscaping Estimate | Landscaping Demo Business</title>
+  <meta name="description" content="Request your free landscaping estimate in Charlottesville and Albemarle County. No obligation — we schedule a free on-site visit within 48 hours.">
+  <link rel="canonical" href="https://[CLIENT-DOMAIN]/contact">
+  <meta property="og:title" content="Free Landscaping Estimate | Landscaping Demo Business">
+  <meta property="og:description" content="Request your free landscaping estimate in Charlottesville and Albemarle County. No obligation — we schedule a free on-site visit within 48 hours.">
+  <meta property="og:url" content="https://[CLIENT-DOMAIN]/contact">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="../../global/brand.css">
+  <link rel="stylesheet" href="../../global/global.css">
+  <link rel="stylesheet" href="contact.css">
+
+  <!-- Schema.org Structured Data -->
+  <!-- SCHEMA TODO (before go-live): confirm telephone and email for ContactPage entity -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact — Landscaping Demo Business",
+    "description": "Request a free landscaping estimate or contact Landscaping Demo Business serving Charlottesville and Albemarle County, Virginia.",
+    "isPartOf": {"@id": "#website"},
+    "about": {"@id": "#business"}
+  }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <nav class="site-nav">
+      <a href="../../index.html" class="site-logo">Landscaping Demo Business</a>
+      <ul class="nav-links">
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="../../pages/services/services.html">Services</a></li>
+        <li><a href="../../pages/about/about.html">About</a></li>
+        <li><a href="../../pages/gallery/gallery.html">Gallery</a></li>
+        <li><a href="../../pages/contact/contact.html" class="active">Contact</a></li>
+      </ul>
+      <a href="../../pages/contact/contact.html" class="nav-cta">Get Your Free Estimate</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="material-symbols-outlined nav-toggle-icon">menu</span>
+      </button>
+    </nav>
+  </header>
+  <!-- nav-overlay is injected by nav.js — do not include as a static HTML element -->
+
+  <main id="main-content">
+
+    <!-- ============================
+         HERO — Contact
+         ============================ -->
+    <section class="contact-hero">
+      <div class="contact-hero__bg">
+        <img
+          src="https://images.unsplash.com/photo-1769184617504-be7e08f3a8b3?w=1600&q=85"
+          alt="Inviting outdoor patio seating area with string lights and garden plants"
+          width="1600"
+          height="900"
+          loading="eager"
+        >
+        <div class="contact-hero__scrim"></div>
+      </div>
+      <div class="contact-hero__content container">
+        <h1 class="contact-hero__headline">Your Property's Next Chapter Starts Here</h1>
+        <p class="contact-hero__subhead">Tell us about your property and we'll schedule a free on-site estimate — no obligation, no pressure, no sales pitch.</p>
+      </div>
+    </section>
+
+    <!-- ============================
+         FORM + CONTACT INFO — Two-Column
+         ============================ -->
+    <section class="contact-form-section">
+      <div class="container">
+        <div class="contact-layout">
+
+          <!-- Left: Estimate Form -->
+          <div class="contact-form-wrap">
+            <h2 class="contact-form__heading">Request Your Free Estimate</h2>
+
+            <form name="free-estimate" method="POST" data-netlify="true" class="estimate-form">
+              <input type="hidden" name="form-name" value="free-estimate">
+
+              <div class="form-group">
+                <label for="full-name" class="form-label">Full Name</label>
+                <input type="text" id="full-name" name="full-name" placeholder="Your full name" required class="form-input">
+              </div>
+
+              <div class="form-group">
+                <label for="email" class="form-label">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="you@email.com" required class="form-input">
+              </div>
+
+              <div class="form-group">
+                <label for="phone" class="form-label">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="(434) 555-0000" class="form-input">
+              </div>
+
+              <div class="form-group">
+                <label for="address" class="form-label">Property Address</label>
+                <input type="text" id="address" name="property-address" placeholder="Street address of the property" class="form-input">
+              </div>
+
+              <div class="form-group">
+                <label for="service-interest" class="form-label">What Are You Looking For?</label>
+                <select id="service-interest" name="service-interest" class="form-select">
+                  <option value="" disabled selected>Select a service</option>
+                  <option value="lawn-care">Lawn Care</option>
+                  <option value="hardscaping">Hardscaping</option>
+                  <option value="landscape-design">Landscape Design</option>
+                  <option value="seasonal-maintenance">Seasonal Maintenance</option>
+                  <option value="multiple-services">Multiple Services</option>
+                  <option value="not-sure">Not Sure Yet</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="project-description" class="form-label">Tell Us About Your Project</label>
+                <textarea id="project-description" name="project-description" rows="5" placeholder="Describe what you're looking for — the more detail, the better we can prepare for your estimate." class="form-textarea"></textarea>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">How Should We Reach You?</label>
+                <div class="radio-group">
+                  <label class="radio-label">
+                    <input type="radio" name="contact-method" value="phone" class="form-radio">
+                    <span>Phone</span>
+                  </label>
+                  <label class="radio-label">
+                    <input type="radio" name="contact-method" value="email" class="form-radio">
+                    <span>Email</span>
+                  </label>
+                  <label class="radio-label">
+                    <input type="radio" name="contact-method" value="either" class="form-radio" checked>
+                    <span>Either is fine</span>
+                  </label>
+                </div>
+              </div>
+
+              <button type="submit" class="btn-primary btn-primary--large btn--full">Send My Request</button>
+            </form>
+
+            <!-- Success / Error Messages (hidden by default, toggled by Netlify or JS) -->
+            <div class="form-message form-message--success" hidden>
+              <span class="material-symbols-outlined">check_circle</span>
+              <p>Your request is on its way. We'll reach out within one business day to schedule your free on-site estimate. No obligation — just a conversation about your property.</p>
+            </div>
+            <div class="form-message form-message--error" hidden>
+              <span class="material-symbols-outlined">error</span>
+              <!-- COPY FLAG: phone number and email address for error fallback -->
+              <p>Something went wrong on our end — your request didn't go through. Please try again, or contact us directly at [NEEDS CLIENT REVIEW: phone number] or [NEEDS CLIENT REVIEW: email address]. We don't want a form glitch to stand between you and a great yard.</p>
+            </div>
+          </div>
+
+          <!-- Right: Direct Contact Info -->
+          <div class="contact-sidebar">
+            <div class="contact-direct">
+              <h3 class="contact-direct__heading">Prefer to Call?</h3>
+              <p class="contact-direct__body">Some people would rather talk it through. We get that.</p>
+              <ul class="contact-direct__list">
+                <!-- COPY FLAG: phone number -->
+                <li>
+                  <span class="material-symbols-outlined">call</span>
+                  <span>[NEEDS CLIENT REVIEW: phone number]</span>
+                </li>
+                <!-- COPY FLAG: email address -->
+                <li>
+                  <span class="material-symbols-outlined">mail</span>
+                  <span>[NEEDS CLIENT REVIEW: email address]</span>
+                </li>
+                <!-- COPY FLAG: business hours -->
+                <li>
+                  <span class="material-symbols-outlined">schedule</span>
+                  <span>[NEEDS CLIENT REVIEW: business hours]</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Service Area -->
+            <div class="contact-service-area">
+              <h3 class="contact-service-area__heading">Where We Work</h3>
+              <!-- COPY FLAG: confirm full service area — additional towns or counties? -->
+              <p class="contact-service-area__body">We serve homeowners throughout Charlottesville, Albemarle County, and the surrounding communities — including Crozet, Ivy, Keswick, and North Garden. [NEEDS CLIENT REVIEW: confirm full service area — additional towns or counties?]</p>
+              <p class="contact-service-area__body">If you're not sure whether your property falls in our service area, ask — the answer is probably yes.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================
+         WHAT HAPPENS NEXT — Plan Reinforcement
+         ============================ -->
+    <section class="what-happens-next">
+      <div class="container">
+        <h2 class="what-happens-next__headline">What Happens After You Hit Send</h2>
+
+        <div class="steps-row">
+          <div class="step">
+            <span class="step__number">1</span>
+            <h3 class="step__title">We receive your request</h3>
+            <p class="step__body">A real person reads it, not an autoresponder.</p>
+          </div>
+          <div class="step">
+            <span class="step__number">2</span>
+            <h3 class="step__title">We schedule a free on-site estimate</h3>
+            <p class="step__body">Usually within 48 hours. We come to your property, walk the space, and listen to what you want.</p>
+          </div>
+          <div class="step">
+            <span class="step__number">3</span>
+            <h3 class="step__title">You receive a detailed proposal</h3>
+            <p class="step__body">Clear scope, clear pricing, no pressure. You decide on your own timeline.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="../../index.html" class="footer-logo">Landscaping Demo Business</a>
+        <p class="footer-tagline">Landscaping Demo Business — Charlottesville &amp; Albemarle County</p>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">Services</h4>
+        <ul>
+          <li><a href="../../pages/services/services.html">Lawn Care</a></li>
+          <li><a href="../../pages/services/services.html">Hardscaping</a></li>
+          <li><a href="../../pages/services/services.html">Landscape Design</a></li>
+          <li><a href="../../pages/services/services.html">Seasonal Maintenance</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">Company</h4>
+        <ul>
+          <li><a href="../../pages/about/about.html">About</a></li>
+          <li><a href="../../pages/gallery/gallery.html">Gallery</a></li>
+          <li><a href="../../pages/contact/contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">Get in Touch</h4>
+        <ul>
+          <!-- COPY FLAG: phone number pending client review -->
+          <li><span class="material-symbols-outlined">call</span> (434) 555-0000</li>
+          <!-- COPY FLAG: email address pending client review -->
+          <li><span class="material-symbols-outlined">mail</span> hello@landscapingdemo.com</li>
+        </ul>
+        <!-- COPY FLAG: business hours pending client review -->
+        <p class="footer-hours">Mon–Fri 7am–5pm, Sat 8am–12pm</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="copyright-year"></span> Landscaping Demo Business. All rights reserved.</p>
+      <p class="footer-service-area">Serving Charlottesville, Albemarle County, and surrounding communities.</p>
+    </div>
+  </footer>
+
+  <script src="../../global/nav.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,268 @@
+/* ═══════════════════════════════════════════
+   Services Page — Landscaping Demo Business
+   ═══════════════════════════════════════════ */
+
+/* ── SERVICES HERO ── */
+.services-hero {
+  position: relative;
+  min-height: 70vh;
+  min-height: 70svh;
+  display: flex;
+  align-items: flex-end;
+  padding-top: 5rem;
+  padding-bottom: var(--space-2xl);
+  overflow: hidden;
+}
+
+.services-hero__bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.services-hero__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.services-hero__scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(var(--color-neutral-dark-rgb), 0.7), rgba(var(--color-neutral-dark-rgb), 0.2));
+}
+
+.services-hero__content {
+  position: relative;
+  z-index: 1;
+  max-width: 48rem;
+}
+
+.services-hero__headline {
+  color: var(--color-neutral-light);
+  margin-bottom: var(--space-md);
+}
+
+.services-hero__subhead {
+  font-family: var(--font-display);
+  font-size: var(--text-h2);
+  font-weight: var(--weight-bold);
+  color: var(--color-neutral-light);
+  margin-bottom: var(--space-sm);
+  line-height: var(--lh-heading);
+}
+
+.services-hero__body {
+  font-size: clamp(1rem, 1.5vw, 1.125rem);
+  color: rgba(var(--color-neutral-light-rgb), 0.9);
+  line-height: var(--lh-body);
+  margin-bottom: var(--space-lg);
+  max-width: 36rem;
+}
+
+.services-hero__cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+/* ── SERVICE DETAIL SECTIONS ── */
+/* Alternating background colors via surface hierarchy */
+.service-detail--lawn {
+  background-color: var(--color-surface);
+}
+
+.service-detail--hardscape {
+  background-color: var(--color-surface-container-low);
+}
+
+.service-detail--design {
+  background-color: var(--color-surface);
+}
+
+.service-detail--seasonal {
+  background-color: var(--color-surface-container-low);
+}
+
+.service-detail__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-xl);
+  margin-bottom: var(--space-xl);
+}
+
+.service-detail__text h2 {
+  margin-bottom: var(--space-md);
+}
+
+.service-detail__text p {
+  color: var(--color-on-surface-variant);
+  line-height: var(--lh-body);
+}
+
+.service-detail__image img {
+  border-radius: var(--radius-xl);
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.service-detail__body {
+  max-width: 48rem;
+}
+
+.service-detail__body p {
+  color: var(--color-on-surface-variant);
+  line-height: var(--lh-body);
+}
+
+/* Service included list */
+.service-detail__list {
+  margin-top: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  list-style: none;
+}
+
+.service-detail__list li {
+  padding-left: var(--space-md);
+  position: relative;
+  color: var(--color-on-surface-variant);
+}
+
+.service-detail__list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.65em;
+  width: 6px;
+  height: 6px;
+  background-color: var(--color-primary);
+  border-radius: 50%;
+}
+
+/* Icon feature row — visual break */
+.service-detail__features {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-sm);
+  margin-top: var(--space-xl);
+  padding-top: var(--space-xl);
+  border-top: 1px solid var(--color-surface-container-high);
+}
+
+.service-feature {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-sm);
+  padding: var(--space-sm);
+  border-radius: var(--radius-xl);
+  background-color: var(--color-surface-container-low);
+}
+
+.service-feature .material-symbols-outlined {
+  color: var(--color-primary);
+  font-size: 1.5rem;
+  flex-shrink: 0;
+  margin-top: 0.125rem;
+}
+
+.service-feature span:last-child {
+  color: var(--color-on-surface-variant);
+  line-height: var(--lh-body);
+}
+
+/* ── WHY CHOOSE US ── */
+.why-choose-section {
+  background-color: var(--color-surface);
+}
+
+.why-choose-section h2 {
+  margin-bottom: var(--space-md);
+}
+
+.why-choose-section__intro {
+  color: var(--color-on-surface-variant);
+  max-width: 48rem;
+  line-height: var(--lh-body);
+  margin-bottom: var(--space-2xl);
+}
+
+.why-choose-section__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+}
+
+.why-choose-section__point {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-sm);
+}
+
+.why-choose-section__point .material-symbols-outlined {
+  color: var(--color-primary);
+  font-size: 1.75rem;
+  flex-shrink: 0;
+}
+
+.why-choose-section__point p {
+  color: var(--color-on-surface-variant);
+  margin-bottom: 0;
+}
+
+/* ── PLAN SECTION (reused from global — page overrides) ── */
+.plan-section .plan-section__cta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-sm);
+}
+
+/* ── FINAL CTA (reused from global — page-specific bg) ── */
+.final-cta-section {
+  background-color: var(--color-surface-container-low);
+}
+
+/* ═══════════════════════════════════════════
+   TABLET — 768px+
+   ═══════════════════════════════════════════ */
+@media (min-width: 768px) {
+  .service-detail__features {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .why-choose-section__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ═══════════════════════════════════════════
+   DESKTOP — 1024px+
+   ═══════════════════════════════════════════ */
+@media (min-width: 1024px) {
+  /* Alternating text/image layout */
+  .service-detail__grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+  }
+
+  /* Reverse: image-left, text-right */
+  .service-detail__grid--reverse {
+    direction: rtl;
+  }
+
+  .service-detail__grid--reverse > * {
+    direction: ltr;
+  }
+
+  .service-detail__features {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .why-choose-section__grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

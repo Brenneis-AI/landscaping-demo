@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landscaping Project Gallery | Landscaping Demo Business</title>
+  <meta name="description" content="See completed landscaping projects in Charlottesville and Albemarle County. Before-and-after transformations in lawn care, hardscaping, and design.">
+  <link rel="canonical" href="https://[CLIENT-DOMAIN]/gallery">
+  <meta property="og:title" content="Landscaping Project Gallery | Landscaping Demo Business">
+  <meta property="og:description" content="See completed landscaping projects in Charlottesville and Albemarle County. Before-and-after transformations in lawn care, hardscaping, and design.">
+  <meta property="og:url" content="https://[CLIENT-DOMAIN]/gallery">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="../../global/brand.css">
+  <link rel="stylesheet" href="../../global/global.css">
+  <link rel="stylesheet" href="gallery.css">
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Gallery — Landscaping Demo Business",
+    "description": "Completed landscaping projects showcasing lawn care, hardscaping, and landscape design work in the Charlottesville and Albemarle County area.",
+    "isPartOf": {"@id": "#website"},
+    "about": {"@id": "#business"}
+  }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <nav class="site-nav">
+      <a href="../../index.html" class="site-logo">Landscaping Demo Business</a>
+      <ul class="nav-links">
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="../../pages/services/services.html">Services</a></li>
+        <li><a href="../../pages/about/about.html">About</a></li>
+        <li><a href="../../pages/gallery/gallery.html" class="active">Gallery</a></li>
+        <li><a href="../../pages/contact/contact.html">Contact</a></li>
+      </ul>
+      <a href="../../pages/contact/contact.html" class="nav-cta">Get Your Free Estimate</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="material-symbols-outlined nav-toggle-icon">menu</span>
+      </button>
+    </nav>
+  </header>
+  <!-- nav-overlay is injected by nav.js — do not include as a static HTML element -->
+
+  <main id="main-content">
+
+    <!-- ============================
+         HERO — Gallery
+         ============================ -->
+    <section class="gallery-hero">
+      <div class="gallery-hero__bg">
+        <img
+          src="https://images.unsplash.com/photo-1759355787118-7b48305965d8?w=1600&q=85"
+          alt="Elegant home with perfectly manicured hedges and curated garden plantings"
+          width="1600"
+          height="900"
+          loading="eager"
+        >
+        <div class="gallery-hero__scrim"></div>
+      </div>
+      <div class="gallery-hero__content container">
+        <h1 class="gallery-hero__headline">The Work Speaks</h1>
+        <p class="gallery-hero__subhead">Completed projects across Charlottesville and Albemarle County — from front yard transformations to full-property overhauls.</p>
+      </div>
+    </section>
+
+    <!-- ============================
+         FEATURED PROJECT — Before/After
+         ============================ -->
+    <section class="featured-project">
+      <div class="container">
+        <h2 class="featured-project__headline">One Property, Two Realities</h2>
+        <p class="featured-project__body">Drag the slider to see the transformation. This is what professional landscaping looks like on a real property in your area — not a stock photo from a template library.</p>
+
+        <div class="before-after">
+          <div class="before-after__frame">
+            <div class="before-after__side before-after__side--before">
+              <!-- COPY FLAG: CLIENT TO PROVIDE: Before/after photo pair for gallery featured project — dramatic transformation preferred -->
+              <div class="img-placeholder" data-label="CLIENT TO PROVIDE: Before/after photo pair for gallery featured project — dramatic transformation preferred">
+                <span class="material-symbols-outlined">photo_camera</span>
+              </div>
+              <span class="before-after__label before-after__label--before">Before</span>
+            </div>
+            <div class="before-after__side before-after__side--after">
+              <div class="img-placeholder" data-label="CLIENT TO PROVIDE: After photo — same property, same angle, completed landscaping">
+                <span class="material-symbols-outlined">photo_camera</span>
+              </div>
+              <span class="before-after__label before-after__label--after">After</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================
+         PROJECT GRID with Category Chips
+         ============================ -->
+    <section class="project-grid-section">
+      <div class="container">
+        <h2 class="project-grid__headline">Recent Work</h2>
+        <!-- COPY FLAG: project details for gallery captions — project type, neighborhood/area, brief description for each project -->
+
+        <!-- Category Filter Chips -->
+        <div class="category-chips" role="tablist" aria-label="Filter projects by category">
+          <button class="chip chip--active" data-filter="all" role="tab" aria-selected="true">All Projects</button>
+          <button class="chip" data-filter="lawn-care" role="tab" aria-selected="false">Lawn Care</button>
+          <button class="chip" data-filter="hardscaping" role="tab" aria-selected="false">Hardscaping</button>
+          <button class="chip" data-filter="landscape-design" role="tab" aria-selected="false">Landscape Design</button>
+          <button class="chip" data-filter="outdoor-living" role="tab" aria-selected="false">Outdoor Living</button>
+        </div>
+
+        <!-- Project Cards Grid -->
+        <div class="project-grid">
+          <!-- Card 1 — Patio Project (Hardscaping) -->
+          <article class="project-card" data-category="hardscaping">
+            <div class="project-card__image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1602860739945-9a61573cd62d?w=800&q=85"
+                alt="Outdoor dining patio with wooden furniture in warm golden hour light"
+                width="800"
+                height="600"
+                loading="lazy"
+              >
+            </div>
+            <div class="project-card__info">
+              <span class="project-card__category">Hardscaping</span>
+              <h3 class="project-card__title">Outdoor Dining Patio</h3>
+              <p class="project-card__location">Charlottesville, VA</p>
+            </div>
+          </article>
+
+          <!-- Card 2 — Lawn Transformation (Lawn Care) -->
+          <article class="project-card" data-category="lawn-care">
+            <div class="project-card__image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1642541744624-7a2a89545a32?w=800&q=85"
+                alt="Expansive green lawn with neatly trimmed hedges and clean edges"
+                width="800"
+                height="600"
+                loading="lazy"
+              >
+            </div>
+            <div class="project-card__info">
+              <span class="project-card__category">Lawn Care</span>
+              <h3 class="project-card__title">Lawn Restoration</h3>
+              <p class="project-card__location">Albemarle County, VA</p>
+            </div>
+          </article>
+
+          <!-- Card 3 — Garden Design (Landscape Design) -->
+          <article class="project-card" data-category="landscape-design">
+            <div class="project-card__image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1750265702999-d9a10643f7f8?w=800&q=85"
+                alt="Vibrant flower garden with roses and daisies in a professionally designed bed"
+                width="800"
+                height="600"
+                loading="lazy"
+              >
+            </div>
+            <div class="project-card__info">
+              <span class="project-card__category">Landscape Design</span>
+              <h3 class="project-card__title">Garden Bed Design</h3>
+              <p class="project-card__location">Charlottesville, VA</p>
+            </div>
+          </article>
+
+          <!-- Card 4 — Outdoor Living (Outdoor Living) -->
+          <article class="project-card" data-category="outdoor-living">
+            <div class="project-card__image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1757851704368-3ae8d337943d?w=800&q=85"
+                alt="Adirondack chairs arranged around a glowing fire pit in a landscaped backyard"
+                width="800"
+                height="600"
+                loading="lazy"
+              >
+            </div>
+            <div class="project-card__info">
+              <span class="project-card__category">Outdoor Living</span>
+              <h3 class="project-card__title">Fire Pit Lounge</h3>
+              <p class="project-card__location">Albemarle County, VA</p>
+            </div>
+          </article>
+
+          <!-- Card 5 — Seasonal Care (Lawn Care) -->
+          <article class="project-card" data-category="lawn-care">
+            <div class="project-card__image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1698802517816-06907d5ca92a?w=800&q=85"
+                alt="Vibrant red maple tree in a well-maintained residential yard during autumn"
+                width="800"
+                height="600"
+                loading="lazy"
+              >
+            </div>
+            <div class="project-card__info">
+              <span class="project-card__category">Lawn Care</span>
+              <h3 class="project-card__title">Seasonal Property Care</h3>
+              <p class="project-card__location">Charlottesville, VA</p>
+            </div>
+          </article>
+
+          <!-- Card 6 — Deck/Garden Integration (Outdoor Living) -->
+          <article class="project-card" data-category="outdoor-living">
+            <div class="project-card__image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1720279333120-a7395c968f9d?w=800&q=85"
+                alt="Wooden deck surrounded by lush garden plantings and mature trees"
+                width="800"
+                height="600"
+                loading="lazy"
+              >
+            </div>
+            <div class="project-card__info">
+              <span class="project-card__category">Outdoor Living</span>
+              <h3 class="project-card__title">Deck &amp; Garden Integration</h3>
+              <p class="project-card__location">Albemarle County, VA</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================
+         GALLERY CTA
+         ============================ -->
+    <section class="gallery-cta">
+      <div class="container">
+        <h2 class="gallery-cta__headline">Like What You See? Let's Talk About Your Property.</h2>
+        <p class="gallery-cta__body">Every project in this gallery started the same way — a homeowner picked up the phone and said, "I want something better." Your turn.</p>
+        <a href="../../pages/contact/contact.html" class="btn-primary btn-primary--large">Request a Free Estimate</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="../../index.html" class="footer-logo">Landscaping Demo Business</a>
+        <p class="footer-tagline">Landscaping Demo Business — Charlottesville &amp; Albemarle County</p>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">Services</h4>
+        <ul>
+          <li><a href="../../pages/services/services.html">Lawn Care</a></li>
+          <li><a href="../../pages/services/services.html">Hardscaping</a></li>
+          <li><a href="../../pages/services/services.html">Landscape Design</a></li>
+          <li><a href="../../pages/services/services.html">Seasonal Maintenance</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">Company</h4>
+        <ul>
+          <li><a href="../../pages/about/about.html">About</a></li>
+          <li><a href="../../pages/gallery/gallery.html">Gallery</a></li>
+          <li><a href="../../pages/contact/contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">Get in Touch</h4>
+        <ul>
+          <!-- COPY FLAG: phone number pending client review -->
+          <li><span class="material-symbols-outlined">call</span> (434) 555-0000</li>
+          <!-- COPY FLAG: email address pending client review -->
+          <li><span class="material-symbols-outlined">mail</span> hello@landscapingdemo.com</li>
+        </ul>
+        <!-- COPY FLAG: business hours pending client review -->
+        <p class="footer-hours">Mon–Fri 7am–5pm, Sat 8am–12pm</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="copyright-year"></span> Landscaping Demo Business. All rights reserved.</p>
+      <p class="footer-service-area">Serving Charlottesville, Albemarle County, and surrounding communities.</p>
+    </div>
+  </footer>
+
+  <script src="../../global/nav.js" defer></script>
+  <script src="../../global/before-after.js" defer></script>
+  <script src="gallery.js" defer></script>
+
+  <!-- Developer Handoff
+    Page: gallery
+    Interactive elements:
+    - .chip — filter chips toggle active state and filter project cards by data-category
+    - .project-card — filtered based on data-category matching active chip's data-filter
+    State classes:
+    - .chip--active — currently selected filter chip
+    - .project-card--hidden — card hidden by filter (display: none or opacity/scale transition)
+    IDs used by JS:
+    - none — all targeting via classes and data attributes
+  -->
+</body>
+</html>
